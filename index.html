@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub 初心者向け完璧ガイド</title>
+    <!-- Tailwind CSS CDNを読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* フォント設定 (日本語にも適したフォントを指定) */
+        body {
+            font-family: 'Inter', '游ゴシック体', 'YuGothic', 'ヒラギノ角ゴ ProN', 'Hiragino Kaku Gothic ProN', sans-serif;
+            line-height: 1.7;
+        }
+        /* セクションタイトルを強調 */
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a202c; /* 濃いグレー */
+            border-bottom: 4px solid #48bb78; /* グリーンでアンダーライン */
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+        }
+        /* コアコンセプトカードのアイコン色 */
+        .icon-color {
+            color: #48bb78; /* Tailwind green-500 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- ヘッダーナビゲーション -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-900">
+                <span class="text-48bb78">Git</span>Hub Guide
+            </h1>
+            <nav>
+                <a href="#intro" class="text-gray-600 hover:text-48bb78 transition duration-150 mx-2 sm:mx-4 font-medium">はじめに</a>
+                <a href="#concepts" class="text-gray-600 hover:text-48bb78 transition duration-150 mx-2 sm:mx-4 font-medium">コア概念</a>
+                <a href="#workflow" class="text-gray-600 hover:text-48bb78 transition duration-150 mx-2 sm:mx-4 font-medium">基本の流れ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- イントロダクションセクション -->
+        <section id="intro" class="mb-16">
+            <div class="text-center py-16 bg-white shadow-xl rounded-2xl">
+                <h2 class="text-5xl font-extrabold text-gray-900 mb-4">
+                    GitHubって何？ <br class="sm:hidden"> 初心者のための完璧ガイド
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    GitHubは、世界中のエンジニアが協力してプログラム開発を行うためのプラットフォームです。
+                    コードの履歴を管理し、チーム開発をスムーズにするための強力なツール「Git」をWeb上で利用できるようにしたものです。
+                </p>
+            </div>
+        </section>
+
+        <!-- コアコンセプトセクション -->
+        <section id="concepts" class="mb-16">
+            <h2 class="section-title">✨ GitHubを理解するための5つのコア概念</h2>
+            <p class="text-lg mb-8 text-gray-600">
+                まずはこの5つの単語の意味を抑えればOK！
+            </p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- 1. リポジトリ (Repository) -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-48bb78">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-8 h-8 mr-3 icon-color" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">1. リポジトリ (Repository/Repo)</h3>
+                    </div>
+                    <p class="text-gray-700">
+                        意味: プロジェクトの全てのファイル（コード、画像、文書など）と、その変更履歴すべてを保存する場所です。<br>
+                        例え: プロジェクト専用の巨大な「金庫」や「作業フォルダ」
+                    </p>
+                </div>
+
+                <!-- 2. コミット (Commit) -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-yellow-500">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-8 h-8 mr-3 icon-color" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.86 3.84c-2.31 1.76-3.86 4.67-3.86 8.16C4 16.48 7.58 20 12 20s8-3.52 8-7c0-3.49-1.55-6.4-3.86-8.16"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">2. コミット (Commit)</h3>
+                    </div>
+                    <p class="text-gray-700">
+                        意味: ファイルの変更を記録する行為です。写真の「スナップショット」のように、その時点での作業状態を履歴として確定させます。<br>
+                        例え: 「ここまでの作業OK！」と確認ボタンを押す行為。
+                    </p>
+                </div>
+
+                <!-- 3. ブランチ (Branch) -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-8 h-8 mr-3 icon-color" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.857 1.185l.501 1.206c.162.38.21.785.14 1.185l-.501 1.206a2 2 0 01-1.857 1.185H14"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v10a2 2 0 002 2h4a2 2 0 002-2v-5"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">3. ブランチ (Branch)</h3>
+                    </div>
+                    <p class="text-gray-700">
+                        意味: メインのコードの流れから枝分かれさせて、独立した作業スペースを作ることです。メインに影響を与えずに新機能開発やバグ修正ができます。<br>
+                        例え: 本筋のストーリーをコピーした「パラレルワールド」での作業。
+                    </p>
+                </div>
+
+                <!-- 4. マージ (Merge) -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-purple-500">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-8 h-8 mr-3 icon-color" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">4. マージ (Merge)</h3>
+                    </div>
+                    <p class="text-gray-700">
+                        意味: 枝分かれしていたブランチでの変更内容を、メインのコードの流れ（別のブランチ）に取り込むことです。コードを合体させる作業。<br>
+                        例え: パラレルワールドでの作業を本筋のストーリーに統合すること。
+                    </p>
+                </div>
+
+                <!-- 5. プルリクエスト (Pull Request / PR) -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-red-500">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-8 h-8 mr-3 icon-color" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 4v-4z"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">5. プルリクエスト (Pull Request / PR)</h3>
+                    </div>
+                    <p class="text-gray-700">
+                        意味: 「このブランチの変更をメインに取り込んで（Pullして）もらえませんか？」とチームメンバーにお願い・提案する機能です。レビューと承認のプロセスを行います。<br>
+                        例え: 変更を合体させる前に「チェックお願いします」と提出する書類。
+                    </p>
+                </div>
+                
+            </div>
+            
+            <div class="mt-8 p-6 bg-green-100 rounded-xl border border-green-300">
+                <p class="font-semibold text-green-800">💡 まとめ: GitHub = リポジトリにコードを入れ、ブランチで作業し、コミットで記録し、PRを出してマージする場所。</p>
+            </div>
+        </section>
+
+
+        <!-- 基本的なワークフローセクション -->
+        <section id="workflow" class="mb-16">
+            <h2 class="section-title">🚀 実際にやってみよう！基本の4ステップ</h2>
+            <p class="text-lg mb-8 text-gray-600">
+                GitHubを使う上での基本的な流れを体験してみましょう。
+            </p>
+
+            <ol class="space-y-8">
+                <!-- ステップ 1 -->
+                <li class="p-6 bg-white rounded-xl shadow-xl flex flex-col md:flex-row items-start border-l-8 border-green-500">
+                    <div class="flex-shrink-0 w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 md:mb-0 md:mr-6">1</div>
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">リポジトリを「クローン」する</h3>
+                        <p class="text-gray-700">
+                            やること: GitHub上にあるリポジトリ（プロジェクトの金庫）を、自分のPCに丸ごとコピーすることです。ローカル（手元）で作業を開始するための第一歩です。
+                        </p>
+                        <code class="block bg-gray-100 p-3 mt-3 rounded text-sm text-gray-700 overflow-x-auto">
+                            git clone [リポジトリのURL]
+                        </code>
+                    </div>
+                </li>
+
+                <!-- ステップ 2 -->
+                <li class="p-6 bg-white rounded-xl shadow-xl flex flex-col md:flex-row items-start border-l-8 border-yellow-500">
+                    <div class="flex-shrink-0 w-12 h-12 bg-yellow-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 md:mb-0 md:mr-6">2</div>
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">新しい「ブランチ」を作成して切り替える</h3>
+                        <p class="text-gray-700">
+                            やること: メインのコードを壊さないよう、個人用の作業部屋（ブランチ）を作ります。
+                        </p>
+                        <code class="block bg-gray-100 p-3 mt-3 rounded text-sm text-gray-700 overflow-x-auto">
+                            git checkout -b [新しいブランチ名]
+                        </code>
+                    </div>
+                </li>
+
+                <!-- ステップ 3 -->
+                <li class="p-6 bg-white rounded-xl shadow-xl flex flex-col md:flex-row items-start border-l-8 border-blue-500">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 md:mb-0 md:mr-6">3</div>
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">コードを書き、「コミット」して「プッシュ」する</h3>
+                        <p class="text-gray-700">
+                            やること: ファイルを変更した後、コミットで変更を記録し、プッシュでその変更をGitHub上の自分のブランチにアップロードします。
+                        </p>
+                        <code class="block bg-gray-100 p-3 mt-3 rounded text-sm text-gray-700 overflow-x-auto mb-2">
+                            git add .  <!-- 全ての変更ファイルをステージングエリアに追加 -->
+                        </code>
+                        <code class="block bg-gray-100 p-3 mt-3 rounded text-sm text-gray-700 overflow-x-auto mb-2">
+                            git commit -m "追加した機能の簡単な説明"
+                        </code>
+                        <code class="block bg-gray-100 p-3 mt-3 rounded text-sm text-gray-700 overflow-x-auto">
+                            git push origin [新しいブランチ名]
+                        </code>
+                    </div>
+                </li>
+
+                <!-- ステップ 4 -->
+                <li class="p-6 bg-white rounded-xl shadow-xl flex flex-col md:flex-row items-start border-l-8 border-red-500">
+                    <div class="flex-shrink-0 w-12 h-12 bg-red-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 md:mb-0 md:mr-6">4</div>
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">「プルリクエスト」を作成する</h3>
+                        <p class="text-gray-700">
+                            やること: GitHubのWebサイトに戻り、「新しいプルリクエスト」ボタンを押して、メインのコードに自分の変更を取り込む提案をします。レビューを受けて承認されればマージ完了です！
+                        </p>
+                        <p class="text-sm text-red-600 mt-3 font-medium">※ このステップはWebサイト上で行います。</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- まとめ -->
+        <section class="text-center py-12 bg-green-50 rounded-2xl border-2 border-green-300">
+            <h3 class="text-3xl font-bold text-green-800 mb-4">お疲れ様でした！</h3>
+            <p class="text-xl text-green-700">これであなたもGitHubの基本をマスターしました。</p>
+            <p class="text-lg text-green-700 mt-4">最初は難しく感じるかもしれませんが、この流れを繰り返すことで必ず慣れます。恐れずにトライしてみましょう！</p>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 GitHub Beginner Guide. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
